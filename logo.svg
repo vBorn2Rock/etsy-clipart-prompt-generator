@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Clipart Prompt Studio logo">
+  <rect x="1" y="1" width="62" height="62" rx="16" fill="#29223e" stroke="#a995ff" stroke-width="2"/>
+  <path d="M15 19a4 4 0 0 1 4-4h20a4 4 0 0 1 4 4v26a4 4 0 0 1-4 4H19a4 4 0 0 1-4-4z" fill="#b6a4ff"/>
+  <path d="M20 39l7-8 6 6 5-5v12H20z" fill="#29223e"/><circle cx="25" cy="24" r="3" fill="#29223e"/>
+  <path d="M47 9l3 9 9 3-9 3-3 9-3-9-9-3 9-3z" fill="#fff" stroke="#29223e" stroke-width="2" stroke-linejoin="round"/>
+</svg>

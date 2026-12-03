@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html data-theme="dark" lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width,initial-scale=1,viewport-fit=cover" name="viewport"/>
+  <meta content="dark light" name="color-scheme"/>
+  <title>Free AI Clipart Prompt Generator for Etsy Sellers</title>
+  <link rel="canonical" href="https://finsavvyllama.com/clipart-prompt-generator/">
+  <meta property="og:url" content="https://finsavvyllama.com/clipart-prompt-generator/">
+  <meta name="description" content="Create AI clipart prompts for Etsy, watercolor PNGs, stickers and digital products. Customize styles, generate unique variations and copy optimized prompts for free."/>
+  <meta name="keywords" content="AI clipart prompt generator, Etsy clipart prompts, watercolor clipart prompts, AI art prompts, PNG clipart prompts, Midjourney clipart prompts, sticker design prompts, digital product ideas, print on demand prompts"/>
+  <meta property="og:type" content="website"/>
+  <meta property="og:title" content="Free AI Clipart Prompt Generator for Etsy Sellers"/>
+  <meta property="og:description" content="Create AI clipart prompts for Etsy, watercolor PNGs, stickers and digital products. Customize styles, generate unique variations and copy optimized prompts for free."/>
+  <meta name="twitter:card" content="summary"/>
+  <meta name="twitter:title" content="Free AI Clipart Prompt Generator for Etsy Sellers"/>
+  <meta name="twitter:description" content="Create AI clipart prompts for Etsy, watercolor PNGs, stickers and digital products. Customize styles, generate unique variations and copy optimized prompts for free."/>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Etsy Clipart Prompt Generator","description":"A free browser-based prompt builder for clipart, stickers and digital artwork.","applicationCategory":"DesignApplication","operatingSystem":"Any","browserRequirements":"JavaScript enabled","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml"/>
+  <link href="styles.css" rel="stylesheet"/>
+  <script defer="" src="data.js">
+  </script>
+  <script defer="" src="engine.js">
+  </script>
+  <script defer="" src="pdf.js">
+  </script>
+  <script defer="" src="app.js">
+  </script>
+ </head>
+ <body>
+  <header>
+   <div class="brand">
+    <img class="logo" src="logo.svg" alt="" width="42" height="42"/>
+    <div>
+     <strong>
+      Etsy Clipart Prompt Generator
+     </strong>
+     <small class="site-credit">
+     by <a href="https://finsavvyllama.com/"
+          target="_blank"
+          rel="noopener noreferrer">
+        FinSavvyLlama.com
+     </a>
+     </small>
+    </div>
+   </div>
+   <nav aria-label="Workspace navigation">
+    <button aria-current="page" data-nav="studio">
+     Studio
+    </button>
+    <button data-nav="favorites">
+     Favorites
+     <span id="favCount">
+      0
+     </span>
+    </button>
+    <button data-nav="history">
+     History
+     <span id="histCount">
+      0
+     </span>
+    </button>
+    <button data-nav="settings">
+     Settings
+    </button>
+    <button aria-label="Switch theme" id="themeToggle">
+     Light mode
+    </button>
+   </nav>
+  </header>
+  <main>
+   <section id="studio">
+    <div class="hero">
+      <h1>Free AI Clipart Prompt Generator</h1>
+      <p>Create optimized prompts for Etsy clipart, stickers and digital products. Choose a subject or get inspired.</p>
+    </div>
+    <div class="workspace">
+      <section class="composer" aria-label="Prompt idea">
+        <div class="heading"><h2>Design your clipart</h2><button id="reset" class="quiet">Reset</button></div>
+        <div class="preset-line"><label for="preset">Preset</label><select id="preset"><option value="">Browse presets…</option></select><button id="randomize" class="quiet">✦ Inspire me</button></div>
+        <div class="quick-presets" aria-label="Popular presets"><button id="quickFloral">Floral watercolor</button><button id="quickCow">Highland cow</button><button id="quickCute">Cute animals</button></div>
+        <div id="categories"></div>
+        <div class="actions compact-tools"><button id="savePreset">Save as preset</button><button id="jumpDesktop">View prompt</button><span id="selectionSummary" class="summary-count"></span></div>
+        <details class="tool" id="instructionsPanel"><summary>Additional instructions (optional)</summary><div class="tool-body"><label class="sr" for="custom">Additional instructions</label><textarea id="custom" maxlength="20000" placeholder="Only add details not covered above, e.g. holding a strawberry in its left paw." rows="3"></textarea></div></details>
+      </section>
+      <section aria-labelledby="livePromptTitle" class="result" id="livePrompt" tabindex="-1">
+        <div class="heading"><h2 id="livePromptTitle">Your prompt</h2><button aria-pressed="false" id="favoriteBtn">☆ Favorite</button></div>
+        <label class="sr" for="promptOutput">Editable generated prompt</label>
+        <textarea id="promptOutput" maxlength="100000" placeholder="Your ready-to-use prompt will appear here…" rows="6"></textarea>
+        <p class="warning" hidden id="configWarning" role="status"></p>
+        <div class="line status"><span id="mode">Auto-generated</span><span id="wordCount">0 words</span></div>
+        <p class="hint" id="editHint"></p><p class="optimization-indicator" id="smartIndicator" role="status"></p>
+        <div class="actions result-actions"><button class="primary" id="copyPrompt">Copy optimized prompt</button><button id="regenerate">Regenerate</button><details class="export-menu"><summary>Export</summary><div><button id="copyMain">Copy main prompt only</button><button id="downloadTxt">Download TXT</button><button id="downloadPdf">Download PDF</button><button id="printPdf">Print / save PDF</button></div></details></div>
+        <aside class="resource artistly-card" aria-label="Recommended artwork tool">
+          <div class="artistly-brand"><img src="artistly-logo.png" alt="Artistly" width="249" height="60"><span>Recommended creative tool</span></div>
+          <h3>Turn your prompt into artwork</h3>
+          <p>Generate your clipart with Artistly and prepare it for your next digital product.</p>
+          <ul class="artistly-features"><li>Remove backgrounds</li><li>Upscale images up to 3×</li><li>Convert to 300 DPI with Premium bulk actions</li></ul>
+          <a href="https://finsavvyllama.com/go/artistlycpg" rel="noopener noreferrer sponsored" target="_blank">Explore Artistly AI ↗</a>
+          <small>I may earn a commission at no extra cost to you. Features vary by plan.</small>
+        </aside>
+      </section>
+    </div>
+    <div class="refinements">
+
+      <details class="tool" id="outputPanel"><summary><span>Output &amp; background <small id="outputSummary">Transparent clipart</small></span></summary><div class="tool-body"><p class="hint">Choose a background and optional finishing requirements. Transparent clipart is the default.</p><div id="outputOptions"></div><p class="hint">These are prompt instructions; export a PNG with actual transparency in your image tool.</p></div></details>
+      <details class="tool" id="negativePanel"><summary><span>Prompt optimization <small>Quality improvements and exclusions</small></span></summary><div class="tool-body"><p class="hint" id="optimizationStatus">Smart optimization is on by default.</p><div class="line"><label for="optimizationMode">Optimization mode</label><select id="optimizationMode"><option value="smart">Smart optimization (recommended)</option><option value="manual">Manual optimization</option><option value="off">Disabled</option></select></div><div id="negativeOptionsWrap" hidden><p class="hint">Choose the exclusions you want to enforce manually.</p><div class="checks" id="negativeOptions"></div></div><label class="sr" for="negative">Editable negative prompt</label><textarea id="negative" maxlength="100000" placeholder="What should the image avoid?" rows="3"></textarea><div class="actions"><button id="copyNegative">Copy negative prompt</button><button id="negativeReset">Reset custom edits</button></div></div></details>
+      <details class="tool" id="batchPanel"><summary><span>Variations &amp; batch</span></summary><div class="tool-body"><p class="hint">Create distinct visual directions from your current prompt, including manual edits. Your original selections stay intact.</p><div class="line"><label for="batchCount">Quantity</label><select id="batchCount"><option>3</option><option>5</option><option>10</option><option>20</option></select><button class="primary" id="generateBatch">Generate</button></div><div id="batch"></div><div class="actions"><button id="copyBatch">Copy batch</button><button id="downloadBatch">Download TXT</button><button id="downloadBatchPdf">Download PDF</button></div></div></details>
+    </div>
+
+    <section class="seo-guide" aria-labelledby="guide-title">
+      <h2 id="guide-title">Create AI clipart prompts for Etsy and digital products</h2>
+      <p>Build descriptive prompts for watercolor clipart, cute animals, floral illustrations, seasonal designs, stickers and printable PNG artwork. This free clipart prompt builder combines your chosen subject, style, details, pose, colors, composition and quality settings without an account or AI API key.</p>
+      <div class="guide-grid">
+        <article><h3>How to use the clipart prompt generator</h3><ol><li>Choose a subject and art style, or select a preset or Inspire Me.</li><li>Refine colors, details and layout. Transparent clipart settings and smart exclusions are enabled by default.</li><li>Copy the optimized prompt into an image tool such as Artistly, Midjourney or another compatible AI art generator. Export the resulting image in your desired format.</li></ol></article>
+        <article><h3>Clipart prompt ideas</h3><p>Try watercolor floral clipart for stationery, pastel nursery animals, Christmas or Easter illustrations, or kawaii food stickers. Use Variations &amp; batch to explore different visual directions while keeping your chosen attributes.</p><p>Save favorite prompts and download TXT or PDF collections for future design projects.</p></article>
+      </div>
+      <h3>Frequently asked questions</h3>
+      <details class="tool"><summary>Is this AI clipart prompt generator free?</summary><div class="tool-body"><p>Yes. The prompt builder runs locally in your browser. External image-generation tools may have their own fees and usage terms.</p></div></details>
+      <details class="tool"><summary>Can I create transparent PNG clipart?</summary><div class="tool-body"><p>The generator includes instructions for isolated subjects and transparent backgrounds. It creates text prompts, not image files; actual PNG transparency, dimensions and print resolution depend on your image tool and export settings.</p></div></details>
+      <details class="tool"><summary>Can I use the prompts for Etsy or print-on-demand products?</summary><div class="tool-body"><p>You can use these prompts to develop artwork ideas. Check the image tool’s commercial-use terms, third-party rights and your marketplace’s current policies before selling the resulting artwork. This tool is independent and is not affiliated with Etsy.</p></div></details>
+    </section>
+    <div class="mobile-tools"><button id="jumpPrompt">View prompt</button><button id="mobileCopy">Copy optimized prompt</button></div>
+   </section>
+   <section hidden="" id="library">
+    <div class="intro">
+     <div>
+      <span class="eyebrow">
+       YOUR COLLECTION
+      </span>
+      <h2 id="libraryTitle">
+       Favorites
+      </h2>
+     </div>
+    </div>
+    <div class="card">
+     <div class="actions">
+      <label class="sr" for="librarySearch">
+       Search saved prompts
+      </label>
+      <input id="librarySearch" placeholder="Search prompts…" type="search"/>
+      <button id="exportLibrary">
+       Export TXT
+      </button>
+      <button id="clearHistory">
+       Clear history
+      </button>
+     </div>
+     <div id="libraryList">
+     </div>
+    </div>
+   </section>
+   <section hidden="" id="settings">
+    <div class="intro">
+     <h2>Workspace settings</h2>
+    </div>
+    <div class="card settings">
+     <h2>
+      Backup &amp; restore
+     </h2>
+     <p class="warning" hidden="" id="storageWarning">
+     </p>
+     <button hidden="" id="recoveryDownload">
+      Download unreadable data for recovery
+     </button>
+     <p>
+      Export your settings, selections, custom options, presets, favorites and history. Importing replaces workspace data only after validation and confirmation.
+     </p>
+     <div class="actions">
+      <button class="primary" id="backup">
+       Export JSON backup
+      </button>
+      <button id="importBtn">
+       Import JSON backup
+      </button>
+      <input accept=".json,application/json" hidden="" id="importFile" type="file"/>
+     </div>
+     <h2>
+      Custom presets
+     </h2>
+     <div id="customPresets">
+     </div>
+     <h2>
+      Reset application
+     </h2>
+     <p>
+      Remove only this application's stored data.
+     </p>
+     <button id="factoryReset">
+      Reset all app data
+     </button>
+    </div>
+   </section>
+  </main>
+  <section id="clipboardFallback" class="clipboard-fallback" hidden aria-labelledby="clipboardHeading">
+    <h2 id="clipboardHeading">Copy your text manually</h2>
+    <p>Your browser blocked automatic copying. Tap Select all, then use your device’s Copy command. The complete text, including any optimized exclusions, is below.</p>
+    <textarea id="clipboardText" readonly rows="7" aria-label="Full text to copy"></textarea>
+    <div class="actions"><button id="clipboardSelect" class="primary">Select all</button><button id="clipboardClose">Close</button></div>
+  </section>
+  <footer>
+   Independent prompt-building tool · No AI account or API required ·
+   <a href="https://github.com/vBorn2Rock/etsy-clipart-prompt-generator" rel="noopener noreferrer" target="_blank">
+    Upstream project
+   </a>
+<div class="footer-links">
+    <a href="https://finsavvyllama.com/"
+       target="_blank"
+       rel="noopener noreferrer">
+        Visit Our Website
+    </a>
+
+    <span aria-hidden="true">·</span>
+
+    <a href="https://finsavvyllama.com/contact/"
+       target="_blank"
+       rel="noopener noreferrer">
+        Contact Us / Report a Bug
+    </a>
+</div>
+  </footer>
+  <div aria-live="polite" id="toast" role="status">
+  </div>
+ </body>
+</html>

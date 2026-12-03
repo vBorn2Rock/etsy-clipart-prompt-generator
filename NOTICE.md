@@ -16,10 +16,6 @@ This notice preserves known attribution and does not replace a LICENSE file, gra
 
 The application has been substantially revised, including its interface, creative option catalog, prompt generation engine, optimization rules, inspiration and variation tools, local storage, export functionality, accessibility, documentation, and testing.
 
-## Affiliate Disclosure
-
-The application includes an optional affiliate link to Artistly AI. The publisher may earn a commission from qualifying purchases at no extra cost to the user.
-
 ## Disclaimer
 
 Clipart Prompt Studio generates text prompts, not artwork. Image generation, output quality, file formats, transparency, resolution, and commercial usage rights depend on the external image-generation service and its applicable terms. Users are responsible for reviewing those terms and ensuring that their generated content complies with applicable rights and laws.

@@ -93,7 +93,6 @@ Opening `index.html` directly also works in compatible browsers, although local-
 ├── pdf.js              # Local PDF generation
 ├── logo.svg            # Application logo
 ├── favicon.svg         # Browser icon
-├── artistly-logo.png   # Optional recommended-tool branding
 ├── NOTICE.md            # Source attribution and license information
 └── README.md            # Project documentation
 ```

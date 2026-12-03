@@ -1,4 +1,4 @@
-# Clipart Prompt Studio
+# Etsy Clipart Prompt Generator
 
 **Create better AI clipart prompts in seconds.**
 
@@ -8,7 +8,7 @@ A free, browser-based prompt generator for Etsy sellers, digital artists, printa
 ![JavaScript](https://img.shields.io/badge/JavaScript-Vanilla-F7DF1E?logo=javascript&logoColor=black)
 ![Hosting](https://img.shields.io/badge/hosting-static-22A06B)
 
-**[Launch Live Demo](https://mydomain.com/clipart-prompt-generator)** — Try the free Clipart Prompt Studio directly in your browser.
+**[Launch Live Demo](https://finsavvyllama.com/clipart-prompt-generator)** — Try the free Clipart Prompt Studio directly in your browser.
 
 > Clipart Prompt Studio generates **text prompts**, not images. Its local, rule-based engine helps you describe artwork for use with your preferred AI image generator.
 
@@ -31,7 +31,7 @@ A free, browser-based prompt generator for Etsy sellers, digital artists, printa
 
 ## Quick start
 
-1. Open `index.html` in a modern browser, or open the [live demo](https://mydomain.com/clipart-prompt-generator).
+1. Open `index.html` in a modern browser, or open the [live demo](https://finsavvyllama.com/clipart-prompt-generator).
 2. Select a **Main Design** and any other creative attributes, or click **Inspire Me** for instant inspiration.
 3. Review and optionally edit your generated prompt.
 4. Click **Copy Optimized Prompt** and paste it into your preferred image-generation tool.
@@ -80,13 +80,6 @@ Opening `index.html` directly also works in compatible browsers, although local-
 3. Select **Deploy from a branch**, choose `main` and `/ (root)`, then save.
 4. Open the published URL and test copying, exports and storage.
 
-### Static hosting alongside WordPress
-
-Upload the application assets into a dedicated directory such as `public_html/clipart-prompt-generator/`. Keep the relative asset paths intact and enable HTTPS. No WordPress plugin or theme modification is necessary.
-
-Do not overwrite WordPress root files. Development tests and QA documentation are not required in the public hosting directory. Retain applicable license and attribution notices.
-
-For deployment-specific canonical URLs, social metadata, sitemap and indexing guidance, see [SEO-GUIDE.md](SEO-GUIDE.md).
 
 ## Project structure
 
@@ -98,13 +91,9 @@ For deployment-specific canonical URLs, social metadata, sitemap and indexing gu
 ├── engine.js           # Prompt generation, inspiration and validation
 ├── app.js              # Workspace state, interactions and persistence
 ├── pdf.js              # Local PDF generation
-├── embed.js            # Optional embedding support
 ├── logo.svg            # Application logo
 ├── favicon.svg         # Browser icon
 ├── artistly-logo.png   # Optional recommended-tool branding
-├── tests/              # Regression and browser test scripts
-├── SEO-GUIDE.md         # Search and deployment guidance
-├── QA-REPORT.md         # Test results and known limitations
 ├── NOTICE.md            # Source attribution and license information
 └── README.md            # Project documentation
 ```
@@ -124,19 +113,6 @@ Use **Settings → Export JSON backup** before switching browsers, domains or cl
 | `Tab` | Navigate controls |
 | `Enter / Space` | Activate focused buttons and disclosures |
 
-## Testing
-
-Run the following from the project root with Node.js and Python installed:
-
-```bash
-node tests/engine.test.cjs
-node tests/clipboard.test.cjs
-node tests/dom_smoke.test.cjs
-node tests/pdf.test.cjs
-python3 tests/static_test.py
-```
-
-Browser suites are available in `tests/browser_test.py` and `tests/browser_layout_inline.py` and require Playwright and Chromium. See [QA-REPORT.md](QA-REPORT.md) for prerequisites, previously executed checks and outstanding live-browser verification. Physical Safari/iPad and deployment-specific behavior should be tested before release.
 
 ## Troubleshooting
 
